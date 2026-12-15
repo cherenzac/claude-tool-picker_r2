@@ -38,20 +38,23 @@ MCP connectors work in all tabs but behave differently:
 
 ## Installation
 
-### Option 1: Upload to Cowork (recommended)
+### Option 1: Upload to Claude / Cowork (recommended)
 
-1. Download `tool-picker.zip` from [Releases](../../releases)
-2. Open Claude Desktop → Cowork tab
-3. Click **Customize** → **Skills** → **"+"**
-4. Select **"Upload a skill"**
-5. Choose the zip file
+There’s no release ZIP to download. Create one from the repository:
 
-### Option 2: Manual installation
+```sh
+git clone https://github.com/cherenzac/claude-tool-picker_r2.git
+cd claude-tool-picker_r2
+git archive --format=zip --output=tool-picker.zip HEAD tool-picker/
+```
 
-1. Clone this repo or download `SKILL.md`
-2. Create folder: `~/.claude/skills/tool-picker/`
-3. Copy `SKILL.md` into that folder
-4. Restart Claude Desktop
+The ZIP should contain `tool-picker/SKILL.md`, not a copy of the entire repository. Without Git, download the repository source ZIP, extract it, and compress just the `tool-picker` folder into a new ZIP.
+
+In Claude, open **Plugins → Add → Upload plugin** and choose `tool-picker.zip`. If your sidebar still shows **Customize**, use **Customize → Skills → + → Create skill → Upload a skill** instead. See Anthropic’s [skill upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude) if the upload option isn’t visible.
+
+### Option 2: Install locally for Claude Code
+
+Copy [`tool-picker/SKILL.md`](tool-picker/SKILL.md) to `~/.claude/skills/tool-picker/SKILL.md`. This local path is for [Claude Code](https://code.claude.com/docs/en/skills), not Cowork. For Cowork, use the upload above.
 
 ## Enforcing the skill
 
