@@ -1,12 +1,6 @@
 ---
 name: tool-picker
-description: >
-  ALWAYS use this skill FIRST before starting ANY task. Recommends whether 
-  Chat, Cowork, or Code tab is best for the task. Critical for tasks using 
-  MCP connectors where wrong choice can waste entire token allowance.
-  Triggers on: any task description, "help me", "I need", "can you", 
-  file operations, writing, coding, automation, MCP/connector usage, 
-  or mentions of tokens/limits/usage. Use before doing anything else.
+description: Chooses Claude Chat, Cowork, or Code before starting a task. Use for any task, especially files, writing, coding, automation, or MCP connectors, to pick a mode and explain why.
 ---
 
 # Tool Picker
